@@ -1,0 +1,11 @@
+{
+  "formato": 1,
+  "temas": [
+    {"id": "minimal", "nombre": "Minimal", "desc": "Madera clara, lino y plantas", "version": 0, "mb": 0},
+    {"id": "japones", "nombre": "Japonesa", "desc": "Tatami, shoji y faroles de papel", "version": 3, "mb": 10, "foto": "fotos/japones-3.png"},
+    {"id": "retro", "nombre": "Retro 70", "desc": "Naranja, mostaza y alfombra peluda", "version": 3, "mb": 11, "foto": "fotos/retro-3.png",
+     "opciones": {"pc_btn": {"z": -1.0255, "color": [0.95, 0.42, 0.08], "luz": [1.0, 0.45, 0.1]}}},
+    {"id": "espacial", "nombre": "Espacial", "desc": "Tu pieza es una nave: ojo de buey", "version": 3, "mb": 9, "foto": "fotos/espacial-3.png",
+     "opciones": {"espacio": true}}
+  ]
+}
